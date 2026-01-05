@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GIERA Florist Studio</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* Warna */
+      .teks-pink {
+        color: #ed5d95 !important;
+      }
+      .latar-lembut {
+        background-color: #fff5f8;
+      }
+      .garis-pink {
+        border-color: #ed5d95 !important;
+      }
+
+      /* Tombol */
+      .tombol-pink {
+        background-color: #ed5d95;
+        color: white;
+        border: none;
+        transition: 0.3s;
+      }
+      .tombol-pink:hover {
+        background-color: #c9467a;
+        color: white;
+      }
+
+      /* Kartu */
+      .kartu-terbang {
+        transition: 0.3s;
+      }
+      .kartu-terbang:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 12px 24px rgba(237, 93, 149, 0.15) !important;
+      }
+
+      /* Foto Produk */
+      .gambar-produk {
+        width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <nav
+      class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold teks-pink fs-3" href="#">GIERA</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menuUtama"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuUtama">
+          <ul class="navbar-nav ms-auto fw-medium">
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#beranda">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#tentang">Tentang</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#katalog">Katalog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#layanan">Layanan</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link px-3" href="#kontak">Kontak</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header id="beranda" class="py-5 bg-white border-bottom text-center">
+      <div class="container py-5">
+        <h1 class="display-3 fw-bold teks-pink">GIERA</h1>
+        <p class="lead text-muted">
+          Florist Studio Specializing in Artificial Flowers
+        </p>
+        <p class="fst-italic small text-secondary">
+          "Beauty doesn't have to be temporary—it can be long-lasting and
+          timeless"
+        </p>
+      </div>
+    </header>
+
+    <section id="tentang" class="py-5 latar-lembut">
+      <div class="container text-center py-4">
+        <h2 class="fw-bold mb-4">Tentang Kami</h2>
+        <p class="col-md-8 mx-auto lead text-secondary">
+          GIERA is a florist studio specializing in artificial flowers, creating
+          thoughtfully crafted bouquets, flower boxes, and floral arrangements
+          for meaningful moments.
+        </p>
+      </div>
+    </section>
+
+    <section id="katalog" class="py-5">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">Katalog</h2>
+
+        <h6
+          class="text-muted mb-4 fw-bold text-uppercase small border-start border-4 garis-pink ps-2"
+        >
+          Only Flowerbox
+        </h6>
+        <div class="row g-4 mb-5 justify-content-center">
+          <div class="col-6 col-md-4">
+            <div
+              class="card h-100 kartu-terbang border-0 shadow-sm text-center p-2 rounded-3"
+            >
+              <img
+                src="bunga_pink.png"
+                class="card-img-top gambar-produk rounded-2"
+                alt="Pink"
+              />
+              <div class="card-body">
+                <h6 class="fw-bold mb-1 small">PINK VARIANT</h6>
+                <p class="teks-pink fw-bold small mb-0">IDR 45.000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div
+              class="card h-100 kartu-terbang border-0 shadow-sm text-center p-2 rounded-3"
+            >
+              <img
+                src="bunga_black.png"
+                class="card-img-top gambar-produk rounded-2"
+                alt="Black"
+              />
+              <div class="card-body">
+                <h6 class="fw-bold mb-1 small">BLACK VARIANT</h6>
+                <p class="teks-pink fw-bold small mb-0">IDR 45.000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div
+              class="card h-100 kartu-terbang border-0 shadow-sm text-center p-2 rounded-3"
+            >
+              <img
+                src="bunga_white.png"
+                class="card-img-top gambar-produk rounded-2"
+                alt="White"
+              />
+              <div class="card-body">
+                <h6 class="fw-bold mb-1 small">WHITE VARIANT</h6>
+                <p class="teks-pink fw-bold small mb-0">IDR 45.000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h6
+          class="text-muted mb-4 fw-bold text-uppercase small border-start border-4 garis-pink ps-2"
+        >
+          Luxe Variant
+        </h6>
+        <div class="row g-4 mb-5 justify-content-center">
+          <div class="col-6 col-md-4">
+            <div
+              class="card h-100 kartu-terbang border-0 shadow-sm text-center p-2 rounded-3"
+            >
+              <img
+                src="luxe1.jpg"
+                class="card-img-top gambar-produk rounded-2"
+                alt="Luxe A"
+              />
+              <div class="card-body">
+                <h6 class="fw-bold mb-1 small">LUXE VARIANT A</h6>
+                <p class="teks-pink fw-bold small mb-0">IDR 85.000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-4">
+            <div
+              class="card h-100 kartu-terbang border-0 shadow-sm text-center p-2 rounded-3"
+            >
+              <img
+                src="luxe2.jpg"
+                class="card-img-top gambar-produk rounded-2"
+                alt="Luxe B"
+              />
+              <div class="card-body">
+                <h6 class="fw-bold mb-1 small">LUXE VARIANT B</h6>
+                <p class="teks-pink fw-bold small mb-0">IDR 85.000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h6 class="text-center text-muted mb-4 fw-bold text-uppercase small">
+          Flowerbox + Cookies
+        </h6>
+        <div class="row justify-content-center mb-5">
+          <div class="col-6 col-md-4">
+            <div
+              class="card kartu-terbang border-0 shadow-sm text-center p-2 rounded-3"
+            >
+              <img
+                src="bunga_cookies.jpg"
+                class="card-img-top gambar-produk rounded-2"
+                alt="Cookies"
+              />
+              <div class="card-body">
+                <h6 class="fw-bold mb-1 small text-uppercase">
+                  FlowerBox + Cookies
+                </h6>
+                <p class="teks-pink fw-bold small mb-0">IDR 60.000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h6
+          class="text-muted mb-4 fw-bold text-uppercase small border-start border-4 garis-pink ps-2"
+        >
+          Thumbelina Collection
+        </h6>
+        <div class="row g-4 mb-5 justify-content-center">
+          <div class="col-6 col-md-6">
+            <div
+              class="card h-100 kartu-terbang border-0 shadow-sm text-center p-2 rounded-3"
+            >
+              <img
+                src="thumb1.jpg"
+                class="card-img-top gambar-produk rounded-2"
+                alt="Thumb A"
+              />
+              <div class="card-body">
+                <h6 class="fw-bold mb-1 small">THUMBELINA STYLE A</h6>
+                <p class="teks-pink fw-bold small mb-0">IDR 170.000</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-6 col-md-6">
+            <div
+              class="card h-100 kartu-terbang border-0 shadow-sm text-center p-2 rounded-3"
+            >
+              <img
+                src="thumb2.jpg"
+                class="card-img-top gambar-produk rounded-2"
+                alt="Thumb B"
+              />
+              <div class="card-body">
+                <h6 class="fw-bold mb-1 small">THUMBELINA STYLE B</h6>
+                <p class="teks-pink fw-bold small mb-0">IDR 170.000</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="layanan" class="py-5 latar-lembut border-top">
+      <div class="container text-center">
+        <h2 class="fw-bold mb-5">Layanan Kami</h2>
+        <div class="row g-3">
+          <div class="col-md-4">
+            <div
+              class="p-3 bg-white border-0 shadow-sm rounded-3 teks-pink fw-bold small"
+            >
+              REQUEST WARNA
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div
+              class="p-3 bg-white border-0 shadow-sm rounded-3 teks-pink fw-bold small"
+            >
+              REQUEST WRAPPING
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div
+              class="p-3 bg-white border-0 shadow-sm rounded-3 teks-pink fw-bold small"
+            >
+              FREE GREETING CARD
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-4">Hubungi Kami</h2>
+        <div class="col-md-5 mx-auto p-4 border shadow-sm rounded-4 bg-light">
+          <form>
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Nama Lengkap</label>
+              <input
+                type="text"
+                class="form-control border-0 shadow-sm"
+                placeholder="Tulis nama kamu..."
+              />
+            </div>
+            <div class="mb-3">
+              <label class="form-label small fw-bold">Pesan Anda</label>
+              <textarea
+                class="form-control border-0 shadow-sm"
+                rows="4"
+                placeholder="Apa yang ingin kamu sampaikan?"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="btn tombol-pink w-100 fw-bold py-2 rounded-2"
+            >
+              Kirim Pesan
+            </button>
+          </form>
+          <div class="mt-4 text-center">
+            <a
+              href="https://instagram.com/giera__"
+              target="_blank"
+              class="teks-pink text-decoration-none fw-bold mx-2 small"
+              >Instagram</a
+            >
+            <a
+              href="https://tiktok.com/@gieraaa_"
+              target="_blank"
+              class="teks-pink text-decoration-none fw-bold mx-2 small"
+              >TikTok</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-4 border-top text-center bg-white text-muted small">
+      &copy; 2025 GIERA Florist Studio
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
